@@ -237,7 +237,7 @@ Final Year CSE Student — CCET Chandigarh
 
 ## 📄 License
 
-MIT License — feel free to use this project as a reference.
+MIT License —  feel free to use this project as a reference.
 
 ## 📸 Screenshots
 
